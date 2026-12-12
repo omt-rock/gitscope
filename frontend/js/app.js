@@ -1,5 +1,7 @@
 // GitScope - Frontend Logic
 
+// Backend API URL
+const API_BASE_URL = "https://gitscope-api-6jrr.onrender.com";
 const usernameInput = document.getElementById("usernameInput");
 const searchButton = document.getElementById("searchButton");
 
@@ -43,7 +45,7 @@ const repositoriesPerPage = 6;
 // Fetch repositories from our FastAPI backend
 async function fetchRepositories(username) {
     const response = await fetch(
-        `http://127.0.0.1:8000/api/repositories/${encodeURIComponent(username)}`
+        `${API_BASE_URL}/api/repositories/${encodeURIComponent(username)}`
     );
 
     const result = await response.json();
@@ -104,7 +106,7 @@ function displayProfile(profile) {
 // Fetch GitHub profile information
 async function fetchProfile(username) {
     const response = await fetch(
-        `http://127.0.0.1:8000/api/profile/${encodeURIComponent(username)}`
+        `${API_BASE_URL}/api/profile/${encodeURIComponent(username)}`
     );
 
     const result = await response.json();
@@ -970,7 +972,7 @@ exportJsonButton.addEventListener("click", () => {
     }
 
     window.location.href =
-        `http://127.0.0.1:8000/api/export/${encodeURIComponent(username)}/json`;
+        `${API_BASE_URL}/api/export/${encodeURIComponent(username)}/json`;
 });
 
 // Export GitHub data as XML
@@ -982,5 +984,5 @@ exportXmlButton.addEventListener("click", () => {
     }
 
     window.location.href =
-        `http://127.0.0.1:8000/api/export/${encodeURIComponent(username)}/xml`;
+        `${API_BASE_URL}/api/export/${encodeURIComponent(username)}/xml`;
 });
