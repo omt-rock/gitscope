@@ -4,6 +4,14 @@
 
 Enter any GitHub username to retrieve profile information, repository statistics, programming language distribution, and other useful insights.
 
+## 🌐 Live Demo
+
+**Explore GitScope:** https://gitscope-app.netlify.app/
+
+**Backend API Documentation:** https://gitscope-api-6jrr.onrender.com/docs
+
+**GitHub Repository:** https://github.com/omt-rock/gitscope
+
 ## ✨ Features
 
 - **GitHub Profile Search:** Explore public GitHub profiles using a username.
@@ -147,7 +155,17 @@ Once the backend is running, visit:
 
 GitScope provides REST API endpoints through FastAPI.
 
-**Base URL:** `http://127.0.0.1:8000`
+**Production Base URL:**
+
+`https://gitscope-api-6jrr.onrender.com`
+
+**Local Base URL:**
+
+`http://127.0.0.1:8000`
+
+**Interactive API Documentation:**
+
+https://gitscope-api-6jrr.onrender.com/docs
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -243,15 +261,12 @@ All 29 automated tests are currently passing.
 
 ### Dashboard Overview
 
-![GitScope Dashboard][def]
+![GitScope Dashboard](https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/dashboard.png)
 
 ### Repository Analytics
 
-![GitScope Analytics][analytics]
+![GitScope Analytics](https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/analytics.png)
 
-[analytics]: https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/analytics.png
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
-
-[def]: https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/dashboard.png
