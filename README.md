@@ -243,16 +243,15 @@ All 29 automated tests are currently passing.
 
 ### Dashboard Overview
 
-Explore GitHub profiles and view developer information.
-
-![GitScope Dashboard](https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/dashboard.png)
+![GitScope Dashboard][def]
 
 ### Repository Analytics
 
-Visualize programming language distribution and explore repository statistics.
+![GitScope Analytics][analytics]
 
-![GitScope Analytics](https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/analytics.png)
-
+[analytics]: https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/analytics.png
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
+
+[def]: https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/dashboard.png
