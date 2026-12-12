@@ -239,7 +239,6 @@ pytest -v
 
 All 29 automated tests are currently passing.
 
-```markdown
 ## 📸 Screenshots
 
 ### Dashboard Overview
@@ -253,7 +252,6 @@ Explore GitHub profiles and view developer information.
 Visualize programming language distribution and explore repository statistics.
 
 ![GitScope Analytics](https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/analytics.png)
-```
 
 ## 📄 License
 
