@@ -53,6 +53,7 @@ GitScope follows a frontend-backend architecture.
 
 ### Project Structure
 
+```text
 gitscope/
 │
 ├── backend/
@@ -74,6 +75,7 @@ gitscope/
 ├── .gitignore
 ├── LICENSE
 └── README.md
+```
 
 ## 🚀 Installation & Setup
 
@@ -237,17 +239,21 @@ pytest -v
 
 All 29 automated tests are currently passing.
 
+```markdown
 ## 📸 Screenshots
 
 ### Dashboard Overview
+
 Explore GitHub profiles and view developer information.
 
-![GitScope Dashboard](screenshots/dashboard.png)
+![GitScope Dashboard](https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/dashboard.png)
 
 ### Repository Analytics
+
 Visualize programming language distribution and explore repository statistics.
 
-![GitScope Analytics](screenshots/analytics.png)
+![GitScope Analytics](https://raw.githubusercontent.com/omt-rock/gitscope/main/screenshots/analytics.png)
+```
 
 ## 📄 License
 
